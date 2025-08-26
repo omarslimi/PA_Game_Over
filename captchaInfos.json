@@ -1,0 +1,29 @@
+[
+    {
+        "dir": "assets/imgCaptcha/bootstrap",
+        "tiles": [
+            "1.jpg",
+            "2.jpg",
+            "3.jpg",
+            "4.jpg"
+        ]
+    },
+    {
+        "dir": "assets/imgCaptcha/Qe73dpjr_400x400",
+        "tiles": [
+            "1.jpg",
+            "2.jpg",
+            "3.jpg",
+            "4.jpg"
+        ]
+    },
+    {
+        "dir": "assets/imgCaptcha/maxresdefault",
+        "tiles": [
+            "1.jpg",
+            "2.jpg",
+            "3.jpg",
+            "4.jpg"
+        ]
+    }
+]

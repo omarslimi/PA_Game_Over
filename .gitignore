@@ -1,0 +1,39 @@
+# Variables d'environnement
+.env
+.env.local
+.env.production
+
+# Logs
+log.txt
+*.log
+logs/
+
+# Uploads utilisateurs
+uploads/
+upload/
+
+# Cache et temporaires
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Configuration sensitive
+config.php
+database.php
+
+# Fichiers système
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# OS generated files
+ehthumbs.db
+Desktop.ini
