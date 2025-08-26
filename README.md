@@ -14,7 +14,7 @@ Site web style instant gaming développée dans le cadre du projet annuel ESGI 1
 ## Technologies utilisées
 
 **Backend :**
-- PHP 8+
+- PHP 8
 - MySQL
 - PDO pour l'accès aux données
 - PHPMailer pour l'envoi d'emails
